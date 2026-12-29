@@ -1,0 +1,14 @@
+Name: Harsh Sharma
+Education: B.Tech (Computer Science / Engineering)
+Portfolio / GitHub: https://github.com/harsh5145sharma-ux
+Preferred Locations: Jaipur (Offline/Hybrid), Gurugram, Noida, Bengaluru
+Target Roles: Data Analyst, Data Scientist, Machine Learning Engineer, Python Developer, Power BI Developer, GenAI Associate (Full-Time)
+
+Technical Skills:
+- Languages & Querying: Python, SQL, C#
+- Analytics & Visualization: Power BI, Excel, Data Analytics Pipelines
+- AI / ML: Machine Learning, Generative AI, Prompt Engineering, LLM Agents
+
+Selected Projects:
+- Smart Influencer ROI Analyzer (end-to-end analytics pipeline)
+- Crime Hotspot Prediction Model (ML classification & spatial analysis)
